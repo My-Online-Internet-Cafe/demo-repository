@@ -1,9 +1,16 @@
 {
-  "name": "demo-repo",
-  "version": "0.2.0",
-  "description": "A sample package.json",
-  "dependencies": {
-    "@primer/css": "17.0.1"
+  "name": "demo-repository",
+  "version": "1.0.0",
+  "description": "Landing page for My Online Internet Cafe, Durban, South Africa.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"No tests yet\" && exit 0"
   },
-  "license": "MIT"
+  "author": "Sizwe Sicelimilo Sibiya",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/My-Online-Internet-Cafe/demo-repository.git"
+  }
 }
