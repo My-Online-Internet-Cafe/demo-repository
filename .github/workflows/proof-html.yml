@@ -1,11 +1,16 @@
 name: Proof HTML
 on:
   push:
-  workflow_dispatch:
+    branches: [main]
+  pull_request:
 jobs:
-  build:
+  proof:
     runs-on: ubuntu-latest
     steps:
-      - uses: anishathalye/proof-html@v1.1.0
+      - uses: actions/checkout@v4
+      - name: Check HTML
+        uses: anishathalye/proof-html@v2
         with:
           directory: ./
+          check_external_hash: false
+          enforce_https: true
